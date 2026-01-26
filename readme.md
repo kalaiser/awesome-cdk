@@ -80,6 +80,7 @@ This section includes code libraries in various programming languages which vend
 * [cdk-watchful](https://github.com/eladb/cdk-watchful) - Automatic dashboards and alarms for CDK apps.
 * [aws-cdk-billing-alarm](https://github.com/alvyn279/aws-cdk-billing-alarm) - Construct that sets up email alerts for exceeding an amount on your AWS bill.
 * [cdk-monitoring-constructs](https://github.com/cdklabs/cdk-monitoring-constructs) - Use high-level APIs to create monitoring for your AWS apps. Generates dashboards automatically.
+* [What Broke Today](https://whatbroke.today) - AI-powered outage aggregator tracking 100+ cloud services (including AWS) with real-time Telegram alerts.
 
 ### Workflows
 
