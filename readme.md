@@ -125,6 +125,7 @@ This section includes code libraries in various programming languages which vend
 
 ## Tools
 
+* [AWS IP Ranges Cloud Security MCP](https://github.com/theluckystrike/aws-ip-ranges-cloud-security-mcp) - Zero-key MCP server for querying official AWS IP prefixes by service and region.
 * [CDK-Dia](https://github.com/pistazie/cdk-dia) - Automatic infrastructure diagrams for AWS CDK.
 
 ## Training Materials and Sample Code
