@@ -126,6 +126,7 @@ This section includes code libraries in various programming languages which vend
 ## Tools
 
 * [CDK-Dia](https://github.com/pistazie/cdk-dia) - Automatic infrastructure diagrams for AWS CDK.
+* [Laytrace](https://github.com/maciejpvp/Laytrace) - Interactive infrastructure diagrams and resource change reports for AWS CDK diffs.
 
 ## Training Materials and Sample Code
 
